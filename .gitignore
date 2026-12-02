@@ -1,0 +1,16 @@
+# Simulation generated files
+build/
+*.vcd
+*.vvp
+
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+*.qws
+c5_pin_model_dump.txt
+
+# Temporary files
+*.log
+*.bak
+*~
