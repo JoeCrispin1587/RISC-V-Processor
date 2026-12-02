@@ -1,0 +1,32 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Mon Nov 30 19:07:42 2026
+[*]
+[dumpfile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/build/program_counter.vcd"
+[dumpfile_mtime] "Mon Nov 30 19:00:03 2026"
+[dumpfile_size] 1359
+[savefile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/sim/program_counter.gtkw"
+[timestart] 0
+[size] 1920 1001
+[pos] -27 -24
+*-13.429749 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] program_counter_tb.
+[sst_width] 278
+[signals_width] 166
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@28
+program_counter_tb.clk
+@29
+program_counter_tb.rst
+@28
+program_counter_tb.pc_en
+@22
+program_counter_tb.next_pc[31:0]
+program_counter_tb.pc[31:0]
+program_counter_tb.expected_pc[31:0]
+@420
+program_counter_tb.total_checks
+program_counter_tb.error_count
+[pattern_trace] 1
+[pattern_trace] 0
