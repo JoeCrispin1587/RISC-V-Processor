@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Wed Dec  2 18:26:50 2026
+[*]
+[dumpfile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/build/pc_plus4.vcd"
+[dumpfile_mtime] "Wed Dec  2 18:25:56 2026"
+[dumpfile_size] 1875
+[savefile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/sim/pc_plus4.gtkw"
+[timestart] 0
+[size] 1920 1001
+[pos] -27 -24
+*-14.010552 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 278
+[signals_width] 283
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@22
+pc_plus4_tb.pc[31:0]
+pc_plus4_tb.pc_plus_4[31:0]
+pc_plus4_tb.expected_pc_plus_4[31:0]
+@420
+pc_plus4_tb.total_checks
+@421
+pc_plus4_tb.error_count
+[pattern_trace] 1
+[pattern_trace] 0
