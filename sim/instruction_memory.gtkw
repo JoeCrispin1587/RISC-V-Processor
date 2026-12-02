@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Wed Dec  2 17:19:57 2026
+[*]
+[dumpfile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/build/instruction_memory.vcd"
+[dumpfile_mtime] "Wed Dec  2 17:15:50 2026"
+[dumpfile_size] 2674
+[savefile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/sim/instruction_memory.gtkw"
+[timestart] 0
+[size] 1920 1001
+[pos] -27 -24
+*-13.913255 6320 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 278
+[signals_width] 190
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@22
+instruction_memory_tb.addr[31:0]
+instruction_memory_tb.instr[31:0]
+instruction_memory_tb.expected_instr[31:0]
+@420
+instruction_memory_tb.total_checks
+@421
+instruction_memory_tb.error_count
+[pattern_trace] 1
+[pattern_trace] 0
