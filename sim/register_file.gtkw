@@ -1,0 +1,30 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Sat Dec  5 08:15:24 2026
+[*]
+[dumpfile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/build/register_file.vcd"
+[dumpfile_mtime] "Sat Dec  5 06:41:39 2026"
+[dumpfile_size] 30795
+[savefile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/sim/register_file.gtkw"
+[timestart] 0
+[size] 1920 1001
+[pos] -27 -24
+*-16.077879 55000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 278
+[signals_width] 205
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@29
+register_file_tb.clk
+@28
+register_file_tb.rst
+register_file_tb.reg_write
+@22
+register_file_tb.rs1_addr[4:0]
+register_file_tb.rs2_addr[4:0]
+register_file_tb.rd_addr[4:0]
+register_file_tb.rd_data[31:0]
+register_file_tb.rs1_data[31:0]
+register_file_tb.rs2_data[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
