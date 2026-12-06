@@ -1,0 +1,25 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Sun Dec  6 08:09:24 2026
+[*]
+[dumpfile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/build/imm_gen.vcd"
+[dumpfile_mtime] "Sun Dec  6 08:08:27 2026"
+[dumpfile_size] 4753
+[savefile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/sim/immediate_generator.gtkw"
+[timestart] 0
+[size] 1920 1001
+[pos] -27 -24
+*-11.792717 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 278
+[signals_width] 263
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@28
+immediate_generator_tb.imm_src[2:0]
+@22
+immediate_generator_tb.instr[31:0]
+immediate_generator_tb.imm_ext[31:0]
+@23
+immediate_generator_tb.expected_imm_ext[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
