@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module alu_tb;
 reg [31:0] A,B;
 reg [3:0] alu_control;

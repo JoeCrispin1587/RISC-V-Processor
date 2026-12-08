@@ -1,0 +1,27 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Sun Dec  6 18:46:59 2026
+[*]
+[dumpfile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/build/alu.vcd"
+[dumpfile_mtime] "Sun Dec  6 18:46:04 2026"
+[dumpfile_size] 8964
+[savefile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/sim/alu.gtkw"
+[timestart] 0
+[size] 1920 1001
+[pos] -27 -24
+*-2.728441 2 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 278
+[signals_width] 258
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@22
+alu_tb.alu_control[3:0]
+alu_tb.A[31:0]
+alu_tb.B[31:0]
+alu_tb.result[31:0]
+alu_tb.expected_result[31:0]
+@28
+alu_tb.zero
+alu_tb.expected_zero
+[pattern_trace] 1
+[pattern_trace] 0

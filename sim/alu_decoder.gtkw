@@ -1,0 +1,29 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Tue Dec  8 06:40:47 2026
+[*]
+[dumpfile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/build/alu_decoder.vcd"
+[dumpfile_mtime] "Tue Dec  8 06:39:17 2026"
+[dumpfile_size] 2419
+[savefile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/sim/alu_decoder.gtkw"
+[timestart] 0
+[size] 1920 1001
+[pos] -27 -24
+*-11.893338 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 278
+[signals_width] 249
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@28
+alu_decoder_tb.alu_op[1:0]
+alu_decoder_tb.funct3[2:0]
+@22
+alu_decoder_tb.funct7[6:0]
+alu_decoder_tb.alu_control[3:0]
+alu_decoder_tb.expected_alu_control[3:0]
+@420
+alu_decoder_tb.total_checks
+@421
+alu_decoder_tb.error_count
+[pattern_trace] 1
+[pattern_trace] 0
