@@ -1,0 +1,32 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Wed Dec  9 18:26:29 2026
+[*]
+[dumpfile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/build/main_decoder.vcd"
+[dumpfile_mtime] "Wed Dec  9 18:23:55 2026"
+[dumpfile_size] 2370
+[savefile] "/home/joecrispin1587/Projects/VLSI/RISC-V-Processor/sim/main_decoder.gtkw"
+[timestart] 0
+[size] 1920 1001
+[pos] -27 -24
+*-14.173164 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 278
+[signals_width] 306
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@22
+main_decoder_tb.opcode[6:0]
+@28
+main_decoder_tb.reg_write
+main_decoder_tb.mem_write
+main_decoder_tb.alu_src
+main_decoder_tb.result_src[1:0]
+main_decoder_tb.imm_src[2:0]
+main_decoder_tb.alu_op[1:0]
+main_decoder_tb.branch
+main_decoder_tb.jump
+main_decoder_tb.actual_controls[11:0]
+@29
+main_decoder_tb.expected_controls[11:0]
+[pattern_trace] 1
+[pattern_trace] 0
